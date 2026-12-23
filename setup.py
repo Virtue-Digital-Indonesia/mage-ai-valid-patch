@@ -110,7 +110,7 @@ setuptools.setup(
         'redshift': [
             'boto3==1.26.60',
             'redshift-connector>=2.1.8',
-            'lxml==4.9.4',
+            'lxml==6.1.0',
         ],
         's3': [
             'boto3==1.26.60',
@@ -203,7 +203,7 @@ setuptools.setup(
             "pyodbc==4.0.35; python_version < '3.12'",
             "pyodbc==5.0.1; python_version >= '3.12'",
             'redshift-connector>=2.1.8',
-            'lxml==4.9.4',
+            'lxml==6.1.0',
             'requests_aws4auth==1.1.2',
             'snowflake-connector-python>=4.0.0',
             'sshtunnel==0.4.0',
