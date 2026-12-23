@@ -22,7 +22,7 @@ ipykernel==6.15.0
 ipython==8.10.0
 itsdangerous~=1.1.0
 joblib>=1.1.0
-jupyter-server==2.14.1
+jupyter-server==2.20.0
 jupyter_client==7.4.4
 ldap3==2.9.1
 memory_profiler
